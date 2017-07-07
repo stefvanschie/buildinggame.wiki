@@ -24,3 +24,11 @@ Alright the plugin is now good to go. In case you had the issue where the plugin
 > This happens because the plugin wants to be certain other plugins load first. This is because the plugin may have some issues if plugins are loaded in the wrong order. If you use a plugin manager to disable plugins from loading you have to turn this setting off.
 
 Stop your server (in case it was running) and go to the /BuildingGame/ folder inside your /plugins/ folder and navigate to the config.yml file. Go to `loading` > `load-after-plugins` and change its value to `false`.
+
+## Main spawn
+
+The main spawn is the place where all your players will go once they leave an arena or when the game is over. This position is global meaning that every arena has the same main spawn. To set a main spawn point, type the following command:
+
+    /bg setmainspawn
+
+This will now set the main spawn at your position.
