@@ -1,0 +1,3 @@
+A wiki for everything you need to know about this plugin: from installing to configuring everything to your liking, everything can be found here (and in case there is something missing, let me know). Navigate to different pages on the right. If you want to setup the plugin, just follow the pages from top to bottom until you've got an arena configured. Then just repeat the steps until you're done. If you still need help, you can always message me on GitHub (Issues), DBO (discussion or PM) or SpigotMC (discussion, PM or Spigot Plugin Help section).
+
+The wiki is currently WIP.
