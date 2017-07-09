@@ -1,4 +1,4 @@
-There are a few menus / GUIs in the plugin: Build GUI and its children, Subject GUI, Team GUI, Spectator GUI and the Arena GUI. They're explained below.
+There are a few GUIs in the plugin: Build GUI and its children, Subject GUI, Team GUI, Spectator GUI and the Arena GUI. They're explained below.
 
 ## Build GUI
 
