@@ -10,6 +10,8 @@ Join signs allow you to easily join an arena by simply clicking on the sign. You
 
 Where \<arena\> is replaced with the aren name which players will be joining.
 
+In the config.yml you can set `signs` > `glass-colors-enabled` to `true` to show stained glass behind the signs, where the color would be synced with the state the arena is in. The colors can be changed in the config.yml in `signs` > `glass-colors`.
+
 ## Leave sign
 
 Leave signs allow you to leave the game you're currently in by clicking on the sign. You can create a leave sign like this:
