@@ -48,7 +48,7 @@ This is the default storage mechanism. This will save all statistics to the stat
 
 This is an alternative to flat-file storage. This option is more secure and may be faster with larger amounts of players. To enable MySQL storage go into the config.yml and set `stats` > `database` > `enable` to `true`. Then specify the `stats` > `database` > `user` and `password` settings to your database.
 
-> **Don't share these values with others as they grant access to your database. Please remove these values whenever I ask to share the config.yml in case you encounter a bug and seek support. I'll never ask you to give me those values and these values are not collected by statistic services such as bStats (previously mcstats).**
+> **Don't share these values with others as they grant access to your database.**
 
 Now specify the address to your database inside `stats` > `database` > `address`. If you host your database on the same server as your server, you only have to change the \<database\> to the name of your database. Otherwise you should edit the localhost to the IP of your database host. If you have no idea what I'm talking about only change the database name or ask your host for help with the IP address. Always leave the 'jdbc:' prefix in front of the text.
 
