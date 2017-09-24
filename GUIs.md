@@ -128,6 +128,23 @@ The eleventh category is Pokémon. This category contains 100+ Pokémon related 
 
 The permission `bg.buildmenu.heads.pokemon` is required to view this category.
 
+### Banners menu
+
+With this GUI you can easily create banners and even create banners with more than six patterns. You can specify the default color, and any patterns.
+
+You can change the item shown in the GUI and disable the category in the config.yml. Go to `gui` > `banners`, and then to `id` and `enable`.
+
+The permission `bg.buildmenu.banners` is required to be able to view this GUI.
+
+### Biome menu
+
+With this GUI you can change the biome of your plot. The effects of this will only be visible to players who are playing and spectators, so people from outside won't notice anything. It's recommended to have a decent connection to the server when changing the biome, cause the chunks need to be fully reloaded in order for this to work.
+There are currently sixteen different biomes to choose from.
+
+You can change the item shown in the GUI and disable the category in the config.yml. Go to `gui` > `biome`, and then to `id` and `enable`.
+
+The permission `bg.buildmenu.biome` is required to be able to view this GUI.
+
 ## Subject GUI
 
 The subject GUI contains a list of subjects all players can vote on. The subject with the highest amount of votes will be picked as the theme for the first match, unless the theme is overridden by executing `/bg forcetheme <theme>`. When multiple subjects received the same amount of votes, one of those will be picked at random.
