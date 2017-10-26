@@ -1,4 +1,4 @@
-There are a few GUIs in the plugin: Build GUI and its children, Subject GUI, Team GUI, Spectator GUI and the Arena GUI. They're explained below.
+There are a few GUIs in the plugin: Build GUI and its children, Subject GUI, Team GUI, Spectator GUI, Arena GUI and several Mob GUIs. They're explained below.
 
 ## Build GUI
 
@@ -174,3 +174,7 @@ The spectator GUI is a simplified version of the build GUI, but now for spectato
 ## Arena GUI
 
 This GUI will show a list of all open arenas which can be joined by a player. It'll be shown whenever the player doesn't mention the arena name the want to join inside the join command (`/bg join [name]`).
+
+## Mob GUIs
+
+These GUIs serve to easily modify mobs, like color, style, age, etc. The GUI can be opened by right clicking on an entity on your plot. Depending on the mob, different options may appear. Some mobs can only be removed, others have a variety of options.
