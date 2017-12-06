@@ -5,7 +5,7 @@ Once you have downloaded the plugin extract the files from ZIP file (you can use
 
 > In case the plugin doesn't respond after saying "Waiting for other plugins to load", just continue following these steps. We will show you how to fix this in a little bit.
 
-If you're using a BungeeCord server please follow these steps and want to connect your plugin to BungeeCord (not mandatory) follow these steps. If you're not sure whether you want to use this with BungeeCord, ignore this for now. You can always **come back and hook BungeeCord up later".
+If you're using a BungeeCord server please follow these steps and want to connect your plugin to BungeeCord (not mandatory) follow these steps. If you're not sure whether you want to use this with BungeeCord, ignore this for now. You can always **come back and hook BungeeCord up later**".
 
 > Linking the plugin with BungeeCord means that you can place join signs  and set the main spawn on a different server than the plugin is running. This allows you to keep all your arenas on one server and your hub / spawn on a different one.
 
