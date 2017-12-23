@@ -30,6 +30,14 @@ Statistic signs will show you the player and their statistic for specific statis
 
 Where type is the type of statistic to display and rank the rank to show. So 1 would be the person in first place.
 
+## Spectate sign
+
+Spectate signs will let you spectate the specified player when you click on them. You can create one like this:
+
+> [buildinggame]  
+> spectate  
+> \<playername\>  
+
 ---
 
 All signs are saved in the signs.yml file.
