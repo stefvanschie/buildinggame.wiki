@@ -32,6 +32,14 @@ Keeps track of how many times a player has placed a block.
 
 Keeps track of how long a player has walked for. This is measured in full blocks.
 
+## Points given
+
+Keeps track of the amount of points you have given to other users.
+
+## Points received
+
+Keeps track of the amount of points you have received from other users.
+
 ---
 
 There're two ways the statistics are stored. The first on is flat-file storage, which means that everything is stored in the stats.yml file. The second option is in a MySQL database. MySQL is more secure, because it requires passwords to be changed, but MySQL needs to be hosted which may cost money and may be slower, because a connection with the database needs to be established (however flat-file becomes slower with larger files). Flat-file is less secure, but easier to use as it doesn't require extra hosting.
