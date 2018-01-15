@@ -6,6 +6,8 @@ This plugin supports [LeaderHeads](https://www.spigotmc.org/resources/leaderhead
 * Broken blocks (bg-broken)
 * Placed blocks (bg-placed)
 * Walked blocks (bg-walked)
+* Points given (bg-points_given)
+* Points received (bg-points_received)
 
 The names in parentheses are the values which should be used when creating a sign/hologram/armorstand for LeaderHeads. The usage is exactly the same as any other statistic from the plugin.
 
