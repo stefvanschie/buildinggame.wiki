@@ -121,3 +121,11 @@ If you don't want to / can stop your server you can use the following command to
 In this case \<setting\> would be either wattimer, timer, votetimer or wintimer and the \<value\> would be the amount of seconds they'd last.
 
 This command can be used for all settings in the config.yml, so go ahead and mess with it (for list you can use the optional [add | remove] option between \<setting\> and \<value\> to add or remove values from a list).
+
+## Money
+
+You can change whether an arena receives money or not by using
+
+    /bg enablemoney <name> <true|false>
+
+Where \<name\> is the arena name and \<true | false\> is whether you want money to be enabled or disabled (`true` for enabled, `false` for disabled). By default this option is enabled. The amount of money a player receives can be set in the config.yml > `money`. Note that you can enter a number as well as a mathematical expression in here for the amount of money. The variable `%points%`can be used to base the amount of money on the amount of points a user gained.
