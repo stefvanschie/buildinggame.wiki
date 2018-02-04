@@ -3,8 +3,6 @@ I assume you already have got a server ready to use this plugin for. If not plea
 First you need to download the plugin. You can find the download link on [DBO](https://dev.bukkit.org/projects/buildinggame) (press the download button in the top-right corner of the page) or on [SpigotMC](https://www.spigotmc.org/resources/building-game.10547/) (press the download now button ion the top-right corner of the page).
 Once you have downloaded the plugin extract the files from ZIP file (you can use a program like [WinZip](http://www.winzip.com/win/en/downwz.html) or [7Zip](http://www.7-zip.org/) (some OSs have this built in) to extract the files). Now find the file named buildinggame.jar (it should be the largest file) and copy, move or cut it to the /plugins/ folder inside your Minecraft server folder. Now start the server. Once it's done loading stop the server again. All files should be generated.
 
-> In case the plugin doesn't respond after saying "Waiting for other plugins to load", just continue following these steps. We will show you how to fix this in a little bit.
-
 If you're using a BungeeCord server please follow these steps and want to connect your plugin to BungeeCord (not mandatory) follow these steps. If you're not sure whether you want to use this with BungeeCord, ignore this for now. You can always **come back and hook BungeeCord up later**.
 
 > Linking the plugin with BungeeCord means that you can place join signs  and set the main spawn on a different server than the plugin is running. This allows you to keep all your arenas on one server and your hub / spawn on a different one.
@@ -19,11 +17,7 @@ Now start both the BungeeCord server and the other server and stop. Now go into 
 
 ---
 
-Alright the plugin is now good to go. In case you had the issue where the plugin would be stuck after saying "Waiting for other plugins to be loaded", follow these steps.
-
-> This happens because the plugin wants to be certain other plugins load first. This is because the plugin may have some issues if plugins are loaded in the wrong order. If you use a plugin manager to disable plugins from loading you have to turn this setting off.
-
-Stop your server (in case it was running) and go to the /BuildingGame/ folder inside your /plugins/ folder and navigate to the config.yml file. Go to `loading` > `load-after-plugins` and change its value to `false`.
+Alright the plugin is now good to go.
 
 ## Main spawn
 
