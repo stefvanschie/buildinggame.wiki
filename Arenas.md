@@ -112,8 +112,6 @@ In case you want every timer to be the same, you don't have to specify these val
 
 **Warning:** The server has to be stopped (disabling the plugin will work too) in order to edit files. Otherwise the plugin will not reflect any changes made, and the files will be reset to their previous state once the server is stopped or the plugin is disabled.
 
-> It is recommended to turn `clean-files` off while editing a file. In case you make a typo, the changes will not be removed while `clean-files` is off, so you don't have to retype it again. It is recommended to turn it on again once you're done as it will remove values that may become redundant with new updates.
-
 Look for the `waittimer`, `timer`, `votetimer` and `wintimer` values and change every value to the amount of seconds you want them to be. The `waittimer` is the lobby timer and the `timer` is the build timer. Save the file and once you start up your server again all arenas will be assigned these values and arenas that will be created later will also have these values.
 
 If you don't want to / can stop your server you can use the following command to change the config.yml as well:
