@@ -1,0 +1,13 @@
+This plugin will hook into PlaceholderAPI if it has been installed on your server. This means that it will replace PlaceholderAPI placeholders in messages (as long as the correct placeholder packs are downloaded and enabled) and adds several custom placeholders as well. All placeholders for this plugin start with `buildingame_`
+
+## playing
+
+This returns the total amount of players in Building Game arenas.
+
+## stat_\<stat\>
+
+This will return the value of the specified statistic for the player.
+
+## has_booster
+
+This will return true when a player has one or more active boosters and will return false otherwise.
