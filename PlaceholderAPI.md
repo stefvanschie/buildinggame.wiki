@@ -10,7 +10,7 @@ This will return the value of the specified statistic for the player.
 
 ## has_booster
 
-This will return true when a player has one or more active boosters and will return false otherwise.
+This will return true when a player has one or more active boosters and will return false otherwise. The return value can be changed in the messages.yml `placeholderapi` > `has-booster` > `result` > `true`/`false`.
 
 ## booster_time_left
 
