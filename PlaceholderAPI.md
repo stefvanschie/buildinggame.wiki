@@ -19,3 +19,7 @@ This will return the amount of time is left on the booster. If multiple boosters
 ## booster_activator
 
 This will return a list of all objects which have activated a booster applicable to the player. Duplicates in the list are removed.
+
+## booster_multiplier
+
+This will return the total multiplier of all currently active boosters for the specified players combined.
