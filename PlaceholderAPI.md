@@ -8,7 +8,7 @@ This returns the total amount of players in Building Game arenas.
 
 This will return the value of the specified statistic for the player.
 
-## stat_\<stat\>_top_\<number\>
+## stat_\<stat\>\_top\_\<number\>
 
 This will return the value of the specified statistic for the player in the specified spot, based on a descending ordering of all statistics of the same type.
 
