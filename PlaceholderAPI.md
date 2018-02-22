@@ -8,6 +8,10 @@ This returns the total amount of players in Building Game arenas.
 
 This will return the value of the specified statistic for the player.
 
+## stat_\<stat\>_top_\<number\>
+
+This will return the value of the specified statistic for the player in the specified spot, based on a descending ordering of all statistics of the same type.
+
 ## has_booster
 
 This will return true when a player has one or more active boosters and will return false otherwise. The return value can be changed in the messages.yml `placeholderapi` > `has-booster` > `result` > `true`/`false`.
