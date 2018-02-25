@@ -26,8 +26,8 @@ You can change whether a line should be shown or hidden in certain situations by
 An example of using conditionals:
 ```yaml
 text:
-- &6Players:
-- $players!=max-players &a%players%/%max-players%
-- $players==max-players &aArena is full!
+- '&6Players:'
+- '$players!=max-players &a%players%/%max-players%'
+- '$players==max-players &aArena is full!'
 ```
 These conditionals can be used with every scoreboard.
