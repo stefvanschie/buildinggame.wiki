@@ -22,7 +22,7 @@ The winning scoreboard is shown in the winning phase of a game. The scoreboard c
 
 ---
 
-You can change whether a line should be shown or hidden in certain situations by making use of conditionals. Conditionals are pieces of text which check a condition and only when that condition is met the line will be shown. You start a conditional by using a dollar sign ($) followed by a function name. After that you can use either == or !=. == checks if both values are equal and != checks if both values are unequal. After this another function follows as a comparator for the first function. After a conditional a space is required. The space will not be taken into account when showing the line, nor will the conditional.
+You can change whether a line should be shown or hidden in certain situations by making use of conditionals. Conditionals are pieces of text which check a condition and only when that condition is met the line will be shown. You start a conditional by using a dollar sign ($) followed by a function name. After that you can use either == or !=. == checks if both values are equal and != checks if both values are unequal. After this another function follows as a comparator for the first function. After a conditional a space is required. The space will not be taken into account when showing the line, nor will the conditional. No spaces may be used within a conditional.
 An example of using conditionals:
 ```yaml
 text:
