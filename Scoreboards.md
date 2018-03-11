@@ -30,4 +30,8 @@ text:
 - '$players!=max-players &a%players%/%max-players%'
 - '$players==max-players &aArena is full!'
 ```
-These conditionals can be used with every scoreboard.
+These conditionals can be used with every scoreboard, except the main scoreboard.
+
+Conditional functions:
+- players -> the amount of players currently in the game
+- max-players -> the maximum amount of players this arena can have
