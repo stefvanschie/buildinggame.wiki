@@ -48,7 +48,7 @@ The permission `bg.buildmenu.rain` is required to be able to interact with this 
 
 With this GUI you can change the speed with which you fly. You can set it to 1 (default), 2, 3, 4 or 5, where each one is the amount of times faster than normal.
 
-You can change the item shown in the GUI and disable the category in the config.yml. Go to `gui` > `rain`, and then to `id` and `enable`.
+You can change the item shown in the GUI and disable the category in the config.yml. Go to `gui` > `fly-speed`, and then to `id` and `enable`.
 
 The permission `bg.buildmenu.flyspeed` is required to be able to view this GUI.
 
@@ -58,7 +58,7 @@ The heads GUI allows you to access over 500+ custom heads to use on your plot. I
 
 All heads come from [this website](http://heads.freshcoal.com/maincollection.php), so here you can find a list of all the heads.
 
-You can change the item shown in the GUI and disable the category in the config.yml. Go to `gui` > `rain`, and then to `id` and `enable`.
+You can change the item shown in the GUI and disable the category in the config.yml. Go to `gui` > `heads`, and then to `id` and `enable`.
 
 The permission `bg.buildmenu.heads` is required to be able to view this GUI.
 
