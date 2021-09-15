@@ -1,4 +1,4 @@
-This plugin will hook into PlaceholderAPI if it has been installed on your server. This means that it will replace PlaceholderAPI placeholders in messages (as long as the correct placeholder packs are downloaded and enabled) and adds several custom placeholders as well. All placeholders for this plugin start with `buildingame_`
+This plugin will hook into PlaceholderAPI if it has been installed on your server. This means that it will replace PlaceholderAPI placeholders in messages (as long as the correct placeholder packs are downloaded and enabled) and adds several custom placeholders as well. All placeholders for this plugin start with `buildinggame_`
 
 ## playing
 
