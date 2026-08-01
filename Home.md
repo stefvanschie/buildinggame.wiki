@@ -4,8 +4,8 @@ A wiki for everything you need to know about this plugin: from installing to con
 ### Requirements
 Building Game has the following system requirements. Note that these requirements are for the plugin itself. The server, Java, and the OS are not included in these numbers.
 
-|            | Minimum                                     | Recommended                               |
-|------------|---------------------------------------------|-------------------------------------------|
-| CPU        | Intel Celeron 3205U / AMD Athlon II X3 400e | Intel Xeon X5647 / AMD Phenom II X6 1065T |
-| Memory     | 4 MB RAM                                    | 8 MB RAM                                  |
-| Free space | 8 MB                                        | 16 MB                                     |
+|            | Minimum                                    | Recommended                                  |
+|------------|--------------------------------------------|----------------------------------------------|
+| CPU        | AMD Ryzen 5 5500X3D / Intel Core i7-1195G7 | AMD Ryzen 7 9800X3D / Intel Core Ultra 5 225 |
+| Memory     | 4 MB RAM                                   | 8 MB RAM                                     |
+| Free space | 8 MB                                       | 16 MB                                        |
