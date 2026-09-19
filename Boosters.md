@@ -1,3 +1,5 @@
+Languages: [Dutch (Nederlands)](https://github.com/stefvanschie/buildinggame/wiki/Boosters-(Dutch))
+
 Boosters allow you to boost the amount of money players get when finishing a game. In order to enable a booster, type the following command:
 
     /bg booster <multiplier> <duration> [player]
