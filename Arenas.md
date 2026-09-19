@@ -4,6 +4,7 @@ To create an arena type the following command:
 
     /bg createarena <name>
 
+> [!TIP]
 > bg can be replaced with buildinggame if you prefer that
 
 The \<name\> should be replaced with the name of your arena. If you want to name your arena bg-1, you'd enter:
